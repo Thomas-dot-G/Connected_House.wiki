@@ -1,0 +1,37 @@
+#*Welcome to the Connected_House wiki!*
+
+***
+
+#Plan of the Wiki:
+
+1. General use
+2. How to use the project quickly
+3. How to create your own material
+4. How to develop your own server
+5. Project detail information
+
+# Project detail information
+
+##Identification:
+
+The identification of a component id composed of:
+The NETWORK, the GATEWAY, the NODEID, the TYPE and the VERSION, as followed:
+[NETWORKID;GATEWAY;NODEID;TYPE;VERSION].
+
+The Network is a number linking the bridge component and its probes.
+
+
+##Communication Protocol:
+
+The database knows the version used for every probes. If a version is obsolete, the web software can send the new version to the moteino automatically.
+The new code and the identification number of the probes to update are sent to the Bridge Moteino (the one connected to internet).
+To update the software of the probes, one communication protocol has been adopted between the Bridge Moteino and the Probes ones:
+
+The Bridge Moteino send an invitation to update the software as a broadcast with the identification number of the Probes Moteino to update. 
+
+Once a moteino got the invitation with its identification number, it send back its identification number with a key word (“Yes” for example).
+
+Once the Bridge Moteino got an answer, it wait a very short time and then send the new code.
+
+The Probes Moteino update their code if they have been targeted and then send an answer to the Bridge Moteino with their new Identification number (that contains the version).
+The Bridge Moteino the new identification update to the database and retry to send invitation later if some probes have not updated their code.
