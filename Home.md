@@ -6,10 +6,10 @@
 
 1. General use
 2. How to use the project quickly
-3. [How to create your own material](https://github.com/Thomas-dot-G/Connected_House/wiki#how-to-create-your-own-material)
+3. [How to create your own material](https://github.com/Thomas-dot-G/Connected_House/wiki#3--how-to-create-your-own-material)
 4. How to develop your own server
-5. [How to upload the first code](https://github.com/Thomas-dot-G/Connected_House/wiki#how-to-upload-the-first-code)
-6. [Project detail information](https://github.com/Thomas-dot-G/Connected_House/wiki#project-detail-information)
+5. [How to upload the first code](https://github.com/Thomas-dot-G/Connected_House/wiki#5--how-to-upload-the-first-code)
+6. [Project detail information](https://github.com/Thomas-dot-G/Connected_House/wiki#6--project-detail-information)
 
 #3- How to create your own material
 
@@ -22,7 +22,7 @@ To connect your bridge to the network, you will need a WIZ812MJ module (which is
 
 Once this is done, the moteino bridge will automatically recieved an IP address through the DHCP protocol.
 
-# 5- How to upload the first code
+#5- How to upload the first code
 
 ##Uploading the code to the Bridge Moteino:
 
