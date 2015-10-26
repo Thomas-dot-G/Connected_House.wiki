@@ -6,7 +6,7 @@
 
 1. General use
 2. How to use the project quickly
-3. [How to create your own material](https://github.com/Thomas-dot-G/Connected_House/wiki#how-to create-your-own-material)
+3. [How to create your own material](https://github.com/Thomas-dot-G/Connected_House/wiki#how-to-create-your-own-material)
 4. How to develop your own server
 5. [Project detail information](https://github.com/Thomas-dot-G/Connected_House/wiki#project-detail-information)
 
