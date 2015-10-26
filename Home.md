@@ -8,9 +8,10 @@
 2. How to use the project quickly
 3. [How to create your own material](https://github.com/Thomas-dot-G/Connected_House/wiki#how-to-create-your-own-material)
 4. How to develop your own server
-5. [Project detail information](https://github.com/Thomas-dot-G/Connected_House/wiki#project-detail-information)
+5. [How to upload the first code](https://github.com/Thomas-dot-G/Connected_House/wiki#how-to-upload-the-first-code)
+6. [Project detail information](https://github.com/Thomas-dot-G/Connected_House/wiki#project-detail-information)
 
-# How to create your own material
+#3- How to create your own material
 
 ##Connecting the bridge to the Internet:
 
@@ -21,7 +22,15 @@ To connect your bridge to the network, you will need a WIZ812MJ module (which is
 
 Once this is done, the moteino bridge will automatically recieved an IP address through the DHCP protocol.
 
-# Project detail information
+# 5- How to upload the first code
+
+##Uploading the code to the Bridge Moteino:
+
+Get the Bridge code in the Bridge folder in this GitHub and with the Arduino App, upload the code in the Bridge Moteino. Then, connect it to the Ethernet.
+If you are creating your own server, you will need a python script to be able to update wirelessly your code.
+You can watch how to do it [here](http://lowpowerlab.com/moteino/#wirelessprogramming)
+
+#6- Project detail information
 
 ##Identification:
 
@@ -31,8 +40,7 @@ The NETWORK, the GATEWAY, the NODEID, the TYPE and the VERSION, as followed:
 
 The Network is a number linking the bridge component and its probes.
 
-
-##Communication Protocol:
+## Communication Protocol
 
 The database knows the version used for every probes. If a version is obsolete, the web software can send the new version to the moteino automatically.
 The new code and the identification number of the probes to update are sent to the Bridge Moteino (the one connected to internet).
