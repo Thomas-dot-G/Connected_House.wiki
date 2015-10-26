@@ -19,6 +19,9 @@ To connect your bridge to the network, you will need a WIZ812MJ module (which is
 ![Table to connect the module to the bridge](https://github.com/Thomas-dot-G/Connected_House/blob/master/Pictures/Module-ethernet--moteino.PNG)
 ![Connectivity of the WIZ812MJ module](https://github.com/Thomas-dot-G/Connected_House/blob/master/Pictures/WIZ812MJ-connectivity.gif)
 
+Here is a photo of the circuit setup : 
+![Bridge circuit setup](https://goo.gl/photos/gYmn53DFvKC8yCYt9)
+
 Once this is done, the moteino bridge will automatically recieved an IP address through the DHCP protocol.
 
 # Project detail information
