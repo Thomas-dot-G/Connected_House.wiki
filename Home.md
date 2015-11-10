@@ -34,7 +34,9 @@ Once this is done, the moteino bridge will automatically recieved an IP address 
 
 Get the Bridge code in the Bridge folder in this GitHub and with the Arduino App, upload the code in the Bridge Moteino. Then, connect it to the Ethernet.
 If you are creating your own server, you will need a python script to be able to update wirelessly your code.
+
 You can watch how to do it [here](http://lowpowerlab.com/moteino/#wirelessprogramming)
+
 You can also check our more detail page [here](https://github.com/Thomas-dot-G/Connected_House/wiki/Wireless-Programming)
 
 #6- Project detail information
