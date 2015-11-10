@@ -25,3 +25,17 @@ Add on a moteino the WirelessProgramming_node code and on another moteino the Wi
 If you have different moteino/arduino, you may need to modify a little the code.
 
 Go to the WirelessProgramming_node code and compile it. If necessary allow the software to display information about the compilation do get the .hex file that will be dumped by the arduino software.
+(File -> Preferences -> Check the Display detailed results while compiling)
+
+Locate the .hex file that is displayed on the console of the Arduino app and see where it is located.
+(ex /tmp/build59b0c2e011f1bb3900f12f7d76b6d8ae.tmp/WirelessProgramming_node.ino.hex)
+
+Go to where the file is located (in the example above, in root, in the folder tmp). Copy the file into the Python folder as previously.
+
+### Update the code
+
+Open a new Terminal (or windows command) and go to your 2.7 python repertory.
+Then write the following command line:
+`python WirelessProgramming.py -t 123 -f WirelessProgramming_node.ino.hex -s COM25` 
+123 is the number of the NODE in the code. So change it to match your NODE.
+COM25 is the name of the serial port that you can get from the Arduino App.
