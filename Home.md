@@ -59,6 +59,8 @@ $ gem install rails #install Rails`
 Using the last version of the server that you'd just downloaded, you can now unzip it in the place of you choice and run the following command on a terminal : 
 `$ cd path_to_thingspeak/thingspeak
 
+$ gedit config/database.yml #modify the file with your own settings for your development and production databases
+
 $ rake db:create
 
 $ rake db:schema:load
