@@ -39,7 +39,15 @@ $ sudo apt-get -y install build-essential git mysql-server mysql-client libmysql
 
 Useful link : https://rvm.io/rvm/install
 
-`$ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+
+try downloading the signatures:
+
+    gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+
+or if it fails:
+
+    command curl -sSL https://rvm.io/mpapis.asc | gpg --import -
+
 
 $ curl -sSL https://get.rvm.io | bash -s stable --ruby #install RVM
 
