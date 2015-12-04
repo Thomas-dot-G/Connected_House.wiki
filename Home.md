@@ -33,7 +33,7 @@ During the download you can also install the required librairies:
 ### Install Git and MySQL
 `$ sudo apt-get update
 
-$ sudo apt-get install git mysql-server libmysql-dev #set MySQL root password on install`
+$ sudo apt-get -y install build-essential git mysql-server mysql-client libmysqlclient-dev libxml2-dev libxslt-dev libssl-dev libsqlite3-dev
 
 ### Install Ruby on Rails and RubyGems
 
@@ -60,6 +60,8 @@ Using the last version of the server that you'd just downloaded, you can now unz
 `$ cd path_to_thingspeak/thingspeak
 
 $ gedit config/database.yml #modify the file with your own settings for your development and production databases
+
+$ bundle install #this operation can take a very long time (arount 2 hours) especially for the downloading of the file git://github.com/gregbell/active_admin.git
 
 $ rake db:create
 
