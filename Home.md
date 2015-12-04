@@ -27,6 +27,50 @@ To connect your bridge to the network, you will need a WIZ812MJ module (which is
 Once this is done, the moteino bridge will automatically recieved an IP address through the DHCP protocol.
 
 #4- How to develop your own server
+The server is easy to install on a virtual machine via virtuabox or vmware. You can use a version of Linux like Rasbian if you use a Raspery pi or the last stable version of Ubuntu. To communicate with the server it is then possible to use ssh. 
+First downland the last version of the thingspeak server. 
+During the download you can also install the required librairies: 
+### Install Git and MySQL
+`$ sudo apt-get update
+
+$ sudo apt-get install git mysql-server libmysql-dev #set MySQL root password on install`
+
+### Install Ruby on Rails and RubyGems
+
+Useful link : https://rvm.io/rvm/install
+
+`$ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+
+$ curl -sSL https://get.rvm.io | bash -s stable --ruby #install RVM
+
+$ source ~/.rvm/scripts/rvm #NOTE: you might also have to start a new shell session
+
+$ rvm get stable #update RVM to stable
+
+$ rvm install 2.0.0 #install Ruby 2.0.0
+
+$ rvm use 2.0.0 #use Ruby 2.0.0
+
+$ rvm rubygems latest #install Gems
+
+$ gem install rails #install Rails`
+
+###Install thingspeak: 
+Using the last version of the server that you'd just downloaded, you can now unzip it in the place of you choice and run the following command on a terminal : 
+`$ cd path_to_thingspeak/thingspeak
+
+$ rake db:create
+
+$ rake db:schema:load
+
+$ rails server #launch Thingspeak web server in current session`
+
+Then you can access to Thingspeak web interface at http://<VM IP> :3000/ (or http://localhost:3000/
+from the VM itself). 
+
+If you ever need to import an sql file filename.sql, just copy it in your thingspeak dirrectory and run the command : 
+
+`$ mysql -u root -p thingspeak_development < filename.sql`
 
 #5- How to upload the first code
 
