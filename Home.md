@@ -55,9 +55,9 @@ $ source ~/.rvm/scripts/rvm #NOTE: you might also have to start a new shell sess
 
 $ rvm get stable #update RVM to stable
 
-$ rvm install 2.0.0 #install Ruby 2.0.0
+$ rvm install 2.1.0 #install Ruby 2.1.0
 
-$ rvm use 2.0.0 #use Ruby 2.0.0
+$ rvm use 2.1.0 #use Ruby 2.1.0
 
 $ rvm rubygems latest #install Gems
 
@@ -68,6 +68,8 @@ Using the last version of the server that you'd just downloaded, you can now unz
 `$ cd path_to_thingspeak/thingspeak
 
 $ gedit config/database.yml #modify the file with your own settings for your development and production databases
+
+$ gem install bundler
 
 $ bundle install #this operation can take a very long time (arount 2 hours) especially for the downloading of the file git://github.com/gregbell/active_admin.git
 
