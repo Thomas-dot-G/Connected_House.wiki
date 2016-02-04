@@ -27,6 +27,7 @@ To connect your bridge to the network, you will need a WIZ812MJ module (which is
 Once this is done, the moteino bridge will automatically recieved an IP address through the DHCP protocol.
 
 #4- How to develop your own server
+(thingspeak)
 The server is easy to install on a virtual machine via virtuabox or vmware. You can use a version of Linux like Rasbian if you use a Raspery pi or the last stable version of Ubuntu. To communicate with the server it is then possible to use ssh. 
 First downland the last version of the thingspeak server. 
 During the download you can also install the required librairies: 
@@ -85,6 +86,32 @@ from the VM itself).
 If you ever need to import an sql file filename.sql, just copy it in your thingspeak dirrectory and run the command : 
 
 `$ mysql -u root -p thingspeak_development < filename.sql`
+
+
+Django
+
+first, you need to install python.
+
+install using the following commands:
+
+$ sudo apt-get install python-pip
+
+then you can install the django package
+
+$ sudo pip install django
+
+Now just download the Django folder from the repository put it wherever you want.
+use the following command
+
+$ cd your_path_to_the_django_folder
+(you need to be in the folder where this is the manage.py file)
+
+you only need to run the server now
+
+$ python manage.py runserver
+
+it should be available on http://172.0.0.1:8000
+
 
 #5- How to upload the first code
 
