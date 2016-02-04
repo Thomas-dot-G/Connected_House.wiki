@@ -88,7 +88,7 @@ If you ever need to import an sql file filename.sql, just copy it in your things
 `$ mysql -u root -p thingspeak_development < filename.sql`
 
 
-Django
+###Install Django
 
 first, you need to install python.
 
@@ -105,11 +105,17 @@ use the following command
 
 > $ cd your_path_to_the_django_folder #NOTE: you need to be in the folder where there is the manage.py file
 
+first create an admin :
+
+> $ python manage.py createsuperuser
+
+then juste type your superuser name and password.
+
 you only need to run the server now
 
 > $ python manage.py runserver
 
-it should be available on http://172.0.0.1:8000
+it should be available on http://172.0.0.1:8000 + you can access at the admin page with http://172.0.0.1:8000/admin
 
 
 #5- How to upload the first code
