@@ -103,8 +103,7 @@ then you can install the django package
 Now just download the Django folder from the repository put it wherever you want.
 use the following command
 
-> $ cd your_path_to_the_django_folder
-(you need to be in the folder where this is the manage.py file)
+> $ cd your_path_to_the_django_folder #NOTE: you need to be in the folder where there is the manage.py file
 
 you only need to run the server now
 
