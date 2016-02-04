@@ -94,21 +94,21 @@ first, you need to install python.
 
 install using the following commands:
 
-$ sudo apt-get install python-pip
+> $ sudo apt-get install python-pip
 
 then you can install the django package
 
-$ sudo pip install django
+> $ sudo pip install django
 
 Now just download the Django folder from the repository put it wherever you want.
 use the following command
 
-$ cd your_path_to_the_django_folder
+> $ cd your_path_to_the_django_folder
 (you need to be in the folder where this is the manage.py file)
 
 you only need to run the server now
 
-$ python manage.py runserver
+> $ python manage.py runserver
 
 it should be available on http://172.0.0.1:8000
 
