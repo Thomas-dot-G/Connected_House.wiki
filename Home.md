@@ -134,8 +134,8 @@ You can also check our more detail page [here](https://github.com/Thomas-dot-G/C
 ##Identification:
 
 The identification of a component id composed of:
-The NETWORK, the GATEWAY, the NODEID, the TYPE and the VERSION, as followed:
-[ID;NETWORKID;GATEWAY;NODEID;TYPE;VERSION].
+The ID NETWORK, the GATEWAY, the NODEID, the TYPE and the VERSION, as followed:
+*ID-NETWORKID-GATEWAY-NODEID-TYPE-VERSION*.
 
 The Network is a number linking the bridge component and its probes.
 
