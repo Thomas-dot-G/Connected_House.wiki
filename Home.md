@@ -13,6 +13,21 @@
 
 #1- General use
 
+To start, go to the URL in the top of this main repository to go to the connected house web site.
+There you can sign up to create your account.
+
+You need to get some Bridge and Probes (the administrator of the project are selling some).
+Once you have that, you need to register them on the web site (Sensors -> new Sensor)
+The name (or ID) given is the one that has been given with the probes (or bridge), it is unique. If you made your probes or buy it somewhere else, you need to put that an id in the non flashable memory of your moteinos and put the same when registering it.
+
+You now have some register bridge and probes, you can create a channel. They are used to view your data.
+Each channel can track some sensors. (Channels -> new Channel)
+
+After that, when your probes are sending data, you can visualise them. To visualise them, you should go to Channels -> my Channels and click on watch to follow a set of sensors. The last channel you clicked on will be the one you visualise.
+
+Now you can click on the menu to see you data according to the type of data you send
+
+
 #2- How to use the project quickly
 
 #3- How to create your own material
