@@ -102,9 +102,6 @@ To update the software of the probes, one communication protocol has been adopte
 
 The Bridge Moteino send an invitation to update the software as a broadcast with the identification number of the Probes Moteino to update. 
 
-Once a moteino got the invitation with its identification number, it send back its identification number with a key word (“Yes” for example).
+Once a moteino got the invitation with its identification number, it reboot, and will eventually send some new data transmitted to the server. If so, the new ID of that moteino will contain the new version in it, and the server (that receive the ID) will know that the moteino has been updated. If the updat has fail, the previous ID will be send along the data, and next time the bridge will ask for update, it will send back the update.
 
-Once the Bridge Moteino got an answer, it wait a very short time and then send the new code.
-
-The Probes Moteino update their code if they have been targeted and then send an answer to the Bridge Moteino with their new Identification number (that contains the version).
-The Bridge Moteino the new identification update to the database and retry to send invitation later if some probes have not updated their code.
+The Probes Moteino update their code if they have been targeted and then send an answer to the Bridge Moteino with their new Identification number (that contains the version) when they send some data.
